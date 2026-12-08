@@ -61,7 +61,8 @@ Fixa a válvula de automóvel à outra extremidade da mangueira de jardim com um
 
 ---
 
-Antes da operação, o PodPad tem de ser fixado ao solo com as estacas de tenda. Insira a cavilha de segurança antes de encher o foguete de água com 1/3 de água. Pode então colocar o foguete na plataforma de lançamento. Se quiser saber como construir um foguete de água adequado para o seu lançador, consulte os tutoriais da DLR_next (https://www.raketfuedrockets.com/en/tutorials.htm). Desejamos-te muito sucesso na construção e lançamento dos teus foguetes de água!
+Antes da operação, o PodPad tem de ser fixado ao solo com as estacas de tenda. Insira a cavilha de segurança antes de encher o foguete de água com 1/3 de água. Pode então colocar o foguete na plataforma de lançamento. Se quiser saber como construir um foguete de água adequado para o seu lançador, consulte os tutoriais da DLR_next (https://www.raketfuedrockets.com/en/tutorials.htm). 
+Desejamos-te muito sucesso na construção e lançamento dos teus foguetes de água!
 
 ---
 
