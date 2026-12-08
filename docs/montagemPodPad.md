@@ -7,7 +7,7 @@ Este documento é uma tradução e adaptação de https://www.raketfuedrockets.c
 O PodPad é um lançador para foguetes de água que consiste principalmente em componentes impressos em 3D. As vantagens do PodPad são a elevada fiabilidade e segurança. Isto torna o PodPad o lançador perfeito para professores e alunos que pretendam realizar experiências ou workshops com foguetes de água. 
 
 
-![](img/pad.png)
+![pad](img/pad.png)
 
 ## Materiais e componentes
 
@@ -15,7 +15,7 @@ O PodPad é um lançador para foguetes de água que consiste principalmente em c
 
 **Importante**: Além dos componentes impressos em 3D, necessitas de outros materiais para concluir a construção.
 
-![](img/material.png)
+![material](img/material.png)
 
 * Impresso em 3D: Placa de base
 * Impresso em 3D: 3x Pé do lançador
@@ -45,15 +45,15 @@ Terás de converter os ficheiros STL através de software (dependendo da tua imp
 
 Serre três partes de 15 cm de comprimento do tubo de PVC e ligue os pés do lançador à placa de base.
 
-![](img/monta1.png)
+![montagem 1](img/monta1.png)
 
 Liga a mangueira de jardim à placa de base utilizando o conector de mangueira de jardim. Utilize o dobrador de mangueira impresso em 3D para garantir que a mangueira fica dobrada de forma a permitir que o lançador se mantenha estável e seguro.
 
-![](img/monta2.png)
+![montagem 2](img/monta2.png)
 
 Fixa o mecanismo de libertação com o prego. Engate o elástico de modo a que o mecanismo de libertação seja ativado e puxe o colar do conector da mangueira de jardim para baixo. Ligue a cavilha de segurança à corda de nylon e insira-a no lançador para impedir a ativação do mecanismo de libertação.
 
-![](img/monta3.png)
+![montagem 3](img/monta3.png)
 
 Fixa a válvula de automóvel à outra extremidade da mangueira de jardim com uma braçadeira de mangueira. Poderá ser necessário cortar uma parte da válvula para que encaixe na mangueira. O PodPad está agora completo e pronto a funcionar.
 
