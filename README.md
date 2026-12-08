@@ -20,7 +20,7 @@ Um projeto educativo e experimental que combina **ciência e engenharia** com **
 
 Consulta os documentos complementares do projeto nos links abaixo:
 
-* [Guia de Montagem e Construção](./docs/montagem.md)
+* [Guia de Montagem e Construção](./docs/)
 * [Esquemas Eletrónicos e Ligações](./docs/eletronica.md)
 * [Código de Programação (micro:bit e Arduino)](./docs/codigo.md)
 * [Normas de Segurança e Procedimentos de Lançamento](./docs/seguranca.md)
