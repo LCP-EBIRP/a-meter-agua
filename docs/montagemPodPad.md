@@ -2,6 +2,7 @@
 # Impresso em 3D
 
 Este documento é uma tradução e adaptação de https://www.raketfuedrockets.com/ 
+O documento original pode ser obtido em https://www.raketfuedrockets.com/3dprinting/PodPad_Manual.pdf
 ---
 
 O PodPad é um lançador para foguetes de água que consiste principalmente em componentes impressos em 3D. As vantagens do PodPad são a elevada fiabilidade e segurança. Isto torna o PodPad o lançador perfeito para professores e alunos que pretendam realizar experiências ou workshops com foguetes de água. 
