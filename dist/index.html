@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Meter Água — Lançador de foguetões de água</title>
+  <meta name="description" content="A Meter Água: um projeto educativo que junta ciência, engenharia e diversão. Aprende a construir o PodPad, um lançador de foguetões de água impresso em 3D." />
+  <meta name="theme-color" content="#192e45" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A Meter Água — Lançador de foguetões de água" />
+  <meta property="og:description" content="Constrói o teu lançador PodPad, monta um foguetão de água e descobre a física que o faz voar." />
+  <meta property="og:image" content="./img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_PT" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32.png" />
+  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+  <noscript>
+    <style>.workshop-toggle,#printPage,#viewerLoad,#viewerLoadInline{display:none!important}@media (width<=1000px){.nav{flex-wrap:wrap}.nav-toggle{display:none!important}.nav-links{flex-direction:column;width:100%!important;margin-left:0!important;display:flex!important;position:static!important}}</style>
+  </noscript>
+  <script type="module" crossorigin src="./assets/index-B7_q16UY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BwdD66g5.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="brand" href="#topo">
+          <img src="./img/logo-96.jpg" srcset="./img/logo-96.jpg 96w, ./img/logo-192.jpg 192w, ./img/logo-384.jpg 384w" sizes="48px" width="48" height="48" alt="Logótipo do A Meter Água" />
+          <span class="brand-text">
+            <strong>A Meter Água</strong>
+            <small>engenharia &amp; diversão</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+          <a class="nav-standard" href="#projeto">Projeto</a>
+          <a class="nav-standard" href="#podpad">PodPad</a>
+          <a class="nav-standard" href="#materiais">Materiais</a>
+          <a class="nav-workshop-only" href="#impressao">Impressão</a>
+          <a href="#montagem">Montagem</a>
+          <a href="#seguranca">Segurança</a>
+          <a href="#oficina">Oficina</a>
+          <a class="nav-workshop-only" href="#diario">Diário</a>
+          <a class="nav-standard" href="./manual.pdf" download>Manual PDF</a>
+          <a class="nav-workshop-only" href="#manual">Manual</a>
+          <a class="nav-github" href="https://github.com/franc-pedro/a-meter-agua" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="topo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Projeto educativo · 8 aos 80 anos</span>
+          <h1>Água, ar e uma boa dose de <span class="highlight">engenharia</span>.</h1>
+          <p class="lead">
+            Constrói o teu lançador <strong>PodPad</strong>, monta um foguetão de água
+            e descobre a física que o faz voar. Não precisas de ser um génio — só de
+            vontade de experimentar.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#seguranca">Começar com segurança</a>
+            <a class="btn btn-secondary" href="#montagem">Ver a montagem</a>
+          </div>
+          <ul class="hero-stats" aria-label="Factos rápidos">
+            <li>1/3 de água</li>
+            <li>3 pés impressos em 3D</li>
+            <li>5 m de mangueira</li>
+            <li>3 estacas</li>
+          </ul>
+        </div>
+
+        <figure class="hero-poster">
+          <img
+            src="./img/logo_big-720.jpg"
+            srcset="./img/logo_big-540.jpg 540w, ./img/logo_big-720.jpg 720w"
+            sizes="(max-width: 900px) 80vw, 420px"
+            width="720"
+            height="960"
+            alt="Cartaz do A Meter Água com um jovem engenheiro, um foguetão de água e um moinho."
+            fetchpriority="high"
+          />
+          <figcaption>Cartaz oficial do projeto</figcaption>
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="safety-strip">
+          <span class="safety-strip-icon" aria-hidden="true">!</span>
+          <p><strong>Antes de lançar:</strong> óculos de proteção, distância segura e o PodPad fixo ao chão.</p>
+          <a href="#seguranca">Ver regras de segurança →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projeto">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 · O projeto</span>
+          <h2>Ciência que se pode tocar.</h2>
+          <p>
+            O <strong>A Meter Água</strong> é um laboratório aberto para curiosos de todas as idades.
+            Misturamos física, engenharia e programação para perceber como a água e o ar
+            podem fazer voar um foguetão — e como recolher dados reais de cada lançamento.
+          </p>
+        </div>
+
+        <div class="auto-grid">
+          <article class="card reveal">
+            <div class="icon-badge bg-cyan" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6" />
+                <path d="M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3" />
+                <path d="M7.5 15h9" />
+              </svg>
+            </div>
+            <h3>Ciência na prática</h3>
+            <p>Física, aerodinâmica e pressão do ar com água e garrafas. Aprende fazendo.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon-badge bg-yellow" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="5" width="14" height="14" rx="3" />
+                <path d="M9 9h6v6H9z" />
+                <path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" />
+              </svg>
+            </div>
+            <h3>Tecnologia e dados</h3>
+            <p>Microcontroladores e sensores para medir aceleração e altitude — o próximo passo do projeto.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon-badge bg-sky" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 6 3 12l5 6" />
+                <path d="m16 6 5 6-5 6" />
+                <path d="m13 4-2 16" />
+              </svg>
+            </div>
+            <h3>Competências digitais</h3>
+            <p>Programar, medir, analisar resultados e trabalhar em equipa como um verdadeiro engenheiro.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon-badge bg-safety" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4 6v6c0 5 3.4 8.2 8 9 4.6-.8 8-4 8-9V6l-8-3Z" />
+                <path d="m9 12 2 2 4-5" />
+              </svg>
+            </div>
+            <h3>Segurança primeiro</h3>
+            <p>Planear, testar e lançar com rigor. A diversão só começa quando todos estão protegidos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="podpad">
+      <div class="container split">
+        <div class="reveal">
+          <div class="section-head">
+            <span class="section-kicker">02 · O PodPad</span>
+            <h2>Um lançador fiável e seguro.</h2>
+          </div>
+          <p class="section-copy">
+            O PodPad é um lançador para foguetões de água formado sobretudo por peças
+            impressas em 3D. As suas vantagens são a elevada fiabilidade e segurança,
+            o que o torna ideal para professores e alunos que queiram fazer experiências
+            ou workshops.
+          </p>
+          <p class="section-copy">
+            Não precisas de ter impressora 3D: há muitas lojas de impressão onde podes
+            mandar imprimir as peças por um preço justo.
+          </p>
+          <ul class="benefits">
+            <li>Base estável para lançamentos repetidos</li>
+            <li>Mecanismo de libertação acionado por corda</li>
+            <li>Peças editáveis em FreeCAD, além dos ficheiros STL</li>
+          </ul>
+          <div class="callout">
+            <strong>Queres começar?</strong> O manual em português explica a impressão,
+            a montagem e o lançamento passo a passo.
+          </div>
+        </div>
+
+        <figure class="image-card reveal">
+          <a class="lightbox-link" href="./img/pad.png" data-caption="Desenho 3D do PodPad, com base, três pés e mecanismo de libertação.">
+            <picture>
+              <source srcset="./img/pad.webp" type="image/webp" />
+              <img src="./img/pad.png" width="586" height="422" loading="lazy" alt="Desenho 3D do PodPad, com base, três pés e mecanismo de libertação." />
+            </picture>
+          </a>
+          <figcaption>PodPad: base, três pés e mecanismo de libertação.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="materiais">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">03 · Materiais</span>
+          <h2>O que precisas para construir.</h2>
+          <p>
+            Além das peças impressas em 3D, vais precisar de alguns materiais simples.
+            Marca o que já tens — o progresso fica guardado neste navegador.
+          </p>
+        </div>
+
+        <div class="materials-layout">
+          <figure class="image-card reveal">
+            <a class="lightbox-link" href="./img/material.png" data-caption="Todos os materiais do PodPad, incluindo as peças impressas em 3D, tubo de PVC, mangueira, corda e válvula.">
+              <picture>
+                <source srcset="./img/material.webp" type="image/webp" />
+                <img src="./img/material.png" width="618" height="600" loading="lazy" alt="Peças verdes impressas em 3D, tubo de PVC, mangueira azul, corda, válvula e restantes materiais do PodPad." />
+              </picture>
+            </a>
+            <figcaption>Todos os materiais do PodPad, incluindo as peças impressas em 3D.</figcaption>
+          </figure>
+
+          <div class="panel reveal">
+            <h3>Lista de materiais</h3>
+            <ul class="materials-list" id="materialsList">
+              <li><label><input type="checkbox" data-material="placa-base" /><span>Impresso em 3D: placa de base</span></label></li>
+              <li><label><input type="checkbox" data-material="pes" /><span>Impresso em 3D: 3 pés do lançador</span></label></li>
+              <li><label><input type="checkbox" data-material="libertacao" /><span>Impresso em 3D: mecanismo de libertação</span></label></li>
+              <li><label><input type="checkbox" data-material="cavilha" /><span>Impresso em 3D: cavilha de segurança</span></label></li>
+              <li><label><input type="checkbox" data-material="dobrador" /><span>Impresso em 3D: dobrador de mangueira</span></label></li>
+              <li><label><input type="checkbox" data-material="pvc" /><span>Tubo de PVC (20 mm de diâmetro)</span></label></li>
+              <li><label><input type="checkbox" data-material="conector" /><span>Conector de mangueira para mangueiras de ½"</span></label></li>
+              <li><label><input type="checkbox" data-material="mangueira" /><span>Pelo menos 5 m de mangueira de jardim de ½"</span></label></li>
+              <li><label><input type="checkbox" data-material="bracadeira" /><span>Braçadeira de mangueira adequada</span></label></li>
+              <li><label><input type="checkbox" data-material="corda" /><span>5 m de corda de nylon</span></label></li>
+              <li><label><input type="checkbox" data-material="elastico" /><span>Elástico resistente</span></label></li>
+              <li><label><input type="checkbox" data-material="valvula" /><span>Válvula de pneu de automóvel</span></label></li>
+              <li><label><input type="checkbox" data-material="estacas" /><span>3 estacas de tenda</span></label></li>
+              <li><label><input type="checkbox" data-material="prego" /><span>Prego (máx. 3 mm de espessura, o mais comprido possível)</span></label></li>
+              <li><label><input type="checkbox" data-material="fita" /><span>Fita vedante de rosca</span></label></li>
+            </ul>
+            <div class="checklist-actions">
+              <span id="materialsProgress" aria-live="polite">0 de 15 materiais</span>
+              <button class="btn btn-small" id="resetMaterials" type="button">Limpar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="impressao">
+      <div class="container split">
+        <div class="panel reveal">
+          <span class="section-kicker">04 · Impressão 3D</span>
+          <h2>Imprime as peças.</h2>
+          <p>
+            Os componentes estão disponíveis em STL, prontos para imprimir, e em FreeCAD,
+            para editar e personalizar. Podes converter os STL com o software da tua
+            impressora ou da loja de impressão.
+          </p>
+          <ul class="parts-list">
+            <li><strong>1×</strong> placa de base</li>
+            <li><strong>3×</strong> pé do lançador</li>
+            <li><strong>1×</strong> mecanismo de libertação</li>
+            <li><strong>1×</strong> cavilha de segurança</li>
+            <li><strong>1×</strong> dobrador de mangueira</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/franc-pedro/a-meter-agua/tree/main/PodPad_CAD" target="_blank" rel="noopener noreferrer">Ver ficheiros CAD/STL</a>
+            <a class="btn btn-secondary" href="https://www.freecad.org/" target="_blank" rel="noopener noreferrer">Descarregar FreeCAD</a>
+          </div>
+        </div>
+
+        <aside class="note-card reveal">
+          <h3>Atenção à impressão</h3>
+          <p>
+            A impressão 3D exige experiência com materiais e definições de impressão.
+            Definições incorretas podem danificar a impressora ou originar peças
+            inutilizáveis. O processo deve ser controlado por alguém com experiência.
+          </p>
+          <p>
+            Antes de usar o lançador, faz sempre testes detalhados num ambiente seguro.
+          </p>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="viewer panel reveal" id="podpadViewer">
+          <div class="viewer-head">
+            <div>
+              <span class="section-kicker">Modelo 3D</span>
+              <h3>Explora as peças.</h3>
+              <p>
+                Roda, aproxima e vê a base, o pé e o mecanismo de libertação em 3D.
+                O modelo é carregado apenas quando clicares.
+              </p>
+            </div>
+            <button class="btn btn-primary" id="viewerLoad" type="button">Carregar modelo 3D</button>
+          </div>
+
+          <div
+            class="viewer-stage"
+            id="viewerStage"
+            tabindex="0"
+            aria-label="Visualizador 3D das peças do PodPad. Arrasta para rodar, usa a roda para aproximar e as setas para rodar."
+            aria-describedby="viewerInstructions"
+          >
+            <div class="viewer-placeholder" id="viewerPlaceholder">
+              <span class="viewer-icon" aria-hidden="true">3D</span>
+              <p>Base, pé e mecanismo de libertação em STL.</p>
+              <p class="viewer-meta">Carregamento sob pedido · sem sair da página</p>
+              <button class="btn btn-primary" id="viewerLoadInline" type="button">Abrir visualizador</button>
+              <noscript>
+                <p class="viewer-meta">Ativa JavaScript para abrir o visualizador 3D.</p>
+              </noscript>
+            </div>
+
+            <div class="viewer-loading" id="viewerLoading" hidden>
+              <span class="viewer-spinner" aria-hidden="true"></span>
+              <p>A carregar peças 3D…</p>
+            </div>
+
+            <div class="viewer-error" id="viewerError" hidden>
+              <p>Não foi possível carregar o visualizador 3D neste navegador.</p>
+              <a class="btn btn-secondary" href="./img/pad.png" target="_blank" rel="noopener noreferrer">Ver o render das peças</a>
+            </div>
+
+            <p class="sr-only" id="viewerInstructions">
+              Arrasta para rodar, usa a roda do rato para aproximar e as setas esquerda e
+              direita para rodar a peça selecionada.
+            </p>
+
+            <p class="viewer-status sr-only" id="viewerStatus" aria-live="polite"></p>
+          </div>
+
+          <div class="viewer-toolbar" id="viewerToolbar" hidden>
+            <div class="viewer-parts" role="group" aria-label="Escolher peça">
+              <button class="viewer-part is-active" type="button" data-part="all" aria-pressed="true">Todas</button>
+              <button class="viewer-part" type="button" data-part="baseplate" aria-pressed="false">Base</button>
+              <button class="viewer-part" type="button" data-part="foot" aria-pressed="false">Pé</button>
+              <button class="viewer-part" type="button" data-part="release" aria-pressed="false">Mecanismo</button>
+            </div>
+            <div class="viewer-actions">
+              <button class="btn btn-small" id="viewerRotate" type="button" aria-pressed="false">Auto-rodar</button>
+              <button class="btn btn-small" id="viewerReset" type="button">Repor vista</button>
+              <button class="btn btn-small" id="viewerFullscreen" type="button">Ecrã inteiro</button>
+            </div>
+          </div>
+
+          <p class="viewer-note">
+            Modelos STL: Raketfued Rockets / DLR, com atribuição nos créditos.
+            O carregamento é opcional e não bloqueia a leitura da página.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="montagem">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 · Montagem</span>
+          <h2>Três passos até à base.</h2>
+          <p>
+            Segue a ordem do manual. Faz um teste a seco, sem pressão, antes do primeiro
+            lançamento.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="assembly-step reveal">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-content">
+              <h3>Monta a base</h3>
+              <p>
+                Serra três troços de 15 cm do tubo de PVC e liga os pés do lançador
+                à placa de base.
+              </p>
+              <figure class="assembly-figure">
+                <a class="lightbox-link" href="./img/monta1.png" data-caption="Corte do tubo de PVC, montagem dos pés e o tripé do PodPad montado.">
+                  <picture>
+                    <source srcset="./img/monta1.webp" type="image/webp" />
+                    <img src="./img/monta1.png" width="1288" height="258" loading="lazy" alt="Três imagens: corte do tubo de PVC, ligação dos pés à base e o tripé do PodPad montado." />
+                  </picture>
+                </a>
+                <figcaption>Corte do PVC, montagem dos pés e resultado final.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="assembly-step reveal">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-content">
+              <h3>Liga a mangueira</h3>
+              <p>
+                Liga a mangueira de jardim à placa de base com o conector. Usa o dobrador
+                impresso em 3D para que a mangueira fique curvada de forma segura e o
+                lançador assente bem no chão.
+              </p>
+              <figure class="assembly-figure">
+                <a class="lightbox-link" href="./img/monta2.png" data-caption="Ligação do conector de mangueira e do dobrador impresso em 3D ao PodPad.">
+                  <picture>
+                    <source srcset="./img/monta2.webp" type="image/webp" />
+                    <img src="./img/monta2.png" width="1285" height="319" loading="lazy" alt="Duas imagens das mãos a ligar o conector de mangueira e o dobrador impresso em 3D ao PodPad." />
+                  </picture>
+                </a>
+                <figcaption>Conector de mangueira e dobrador de mangueira.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="assembly-step reveal">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-content">
+              <h3>Prepara o mecanismo</h3>
+              <p>
+                Fixa o mecanismo de libertação com o prego e engata o elástico. Liga a
+                cavilha de segurança à corda de nylon e insere-a no lançador. Na outra
+                ponta da mangueira, fixa a válvula de pneu com uma braçadeira.
+              </p>
+              <figure class="assembly-figure">
+                <a class="lightbox-link" href="./img/monta3.png" data-caption="Mecanismo de libertação, elástico, cavilha de segurança e corda de nylon.">
+                  <picture>
+                    <source srcset="./img/monta3.webp" type="image/webp" />
+                    <img src="./img/monta3.png" width="1276" height="260" loading="lazy" alt="Três imagens do mecanismo de libertação, elástico, cavilha de segurança e corda de nylon." />
+                  </picture>
+                </a>
+                <figcaption>Mecanismo de libertação, elástico e cavilha de segurança.</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lancamento">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">06 · Lançamento</span>
+          <h2>O momento certo.</h2>
+          <p>
+            Antes de pressurizar, fixa o PodPad ao solo com as três estacas e insere a
+            cavilha de segurança. Enche o foguetão com 1/3 de água e coloca-o na base.
+          </p>
+        </div>
+
+        <div class="launch-layout">
+          <figure class="image-card launch-photo reveal">
+            <a class="lightbox-link" href="./img/rocket_crop.png" data-caption="O foguetão de água no ar, depois de descolar do PodPad.">
+              <picture>
+                <source srcset="./img/rocket_crop.webp" type="image/webp" />
+                <img src="./img/rocket_crop.png" width="696" height="757" loading="lazy" alt="Foguete de água no ar, depois de descolar do PodPad, com água a sair da plataforma." />
+              </picture>
+            </a>
+            <figcaption>O foguetão no ar, depois de descolar do PodPad.</figcaption>
+          </figure>
+
+          <div class="panel launch-panel reveal">
+            <h3>Sequência de lançamento</h3>
+            <ol class="launch-steps">
+              <li>Fixa o PodPad ao solo com as 3 estacas.</li>
+              <li>Insere a cavilha de segurança.</li>
+              <li>Enche o foguetão com 1/3 de água.</li>
+              <li>Coloca o foguetão na plataforma.</li>
+              <li>Pressuriza e afasta todos.</li>
+              <li>Puxa a corda de disparo a partir de uma distância segura.</li>
+            </ol>
+            <p class="note-small">
+              Queres construir um foguetão adequado? Consulta os tutoriais da
+              <a href="https://www.raketfuedrockets.com/en/tutorials.htm" target="_blank" rel="noopener noreferrer">DLR_next</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="seguranca">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">07 · Segurança</span>
+          <h2>Segurança primeiro.</h2>
+          <p>
+            O PodPad é seguro quando é usado com bom senso. Antes de pressurizar,
+            confirma sempre estas regras.
+          </p>
+        </div>
+
+        <div class="safety-panel reveal">
+          <div class="safety-lead">
+            <span class="stop-sticker" aria-hidden="true">STOP</span>
+            <p>Se tiveres dúvidas, não lances. A pressão não perdoa improvisos.</p>
+          </div>
+
+          <ul class="safety-grid">
+            <li>
+              <strong>Óculos de proteção</strong>
+              <span>Usa óculos ao testar a pressão e ao lançar.</span>
+            </li>
+            <li>
+              <strong>Distância segura</strong>
+              <span>Mantém-te longe do foguetão pressurizado.</span>
+            </li>
+            <li>
+              <strong>Nunca apontes</strong>
+              <span>O lançador nunca deve apontar para pessoas ou animais.</span>
+            </li>
+            <li>
+              <strong>Fixa ao chão</strong>
+              <span>Usa as três estacas de tenda antes de pressurizar.</span>
+            </li>
+            <li>
+              <strong>Verifica o material</strong>
+              <span>Confirma a mangueira, as braçadeiras, as peças impressas e a válvula.</span>
+            </li>
+            <li>
+              <strong>Protege as mãos</strong>
+              <span>Usa luvas com colas ou epóxi e trabalha ao ar livre.</span>
+            </li>
+            <li>
+              <strong>Autorizações</strong>
+              <span>Confirma as regras da autoridade competente e do proprietário do terreno.</span>
+            </li>
+            <li>
+              <strong>Condições</strong>
+              <span>Não lances com vento forte, trovoada ou equipamento em dúvida.</span>
+            </li>
+          </ul>
+
+          <div class="safety-check">
+            <div class="safety-box">
+              <h3>Antes de lançar</h3>
+              <ol>
+                <li>Fixar o PodPad com as 3 estacas.</li>
+                <li>Inserir a cavilha de segurança.</li>
+                <li>Encher o foguetão com 1/3 de água.</li>
+                <li>Colocar o foguetão na plataforma.</li>
+                <li>Pressurizar e afastar todos.</li>
+                <li>Puxar a corda a partir de uma distância segura.</li>
+              </ol>
+            </div>
+
+            <div class="safety-box">
+              <h3>Nota importante</h3>
+              <details>
+                <summary>Ler o aviso completo do manual</summary>
+                <p>
+                  Todos os componentes 3D disponibilizados neste projeto foram concebidos
+                  e testados no DLR_School_Lab Lampoldshausen/Stuttgart com a ajuda da
+                  Raketfued Rockets. O Centro Aeroespacial Alemão (DLR) é uma das maiores
+                  e mais modernas instituições de investigação da Europa e oferece a
+                  crianças e jovens a oportunidade de descobrir o fascinante mundo da
+                  investigação.
+                </p>
+                <p>
+                  Para ter sucesso na construção de um foguetão de água, tens de trabalhar
+                  de forma muito precisa e cuidadosa. Algumas colas são bastante perigosas:
+                  usa luvas ao trabalhar com colas ou epóxi e não inales os gases. Trabalha
+                  no exterior sempre que possam libertar-se gases tóxicos.
+                </p>
+                <p>
+                  O lançamento de um foguetão de água pode necessitar de autorização da
+                  autoridade competente, dependendo da tua localização. Necessitas da
+                  autorização do proprietário do terreno se lançares em propriedade alheia.
+                  Usa óculos de proteção ao testar a pressão ou ao lançar. Mantém uma
+                  distância segura do foguetão pressurizado.
+                </p>
+                <p>
+                  Não podemos garantir a exatidão, integridade ou viabilidade dos tutoriais.
+                  Não nos responsabilizamos por quaisquer danos ou ferimentos em objetos,
+                  animais ou seres humanos. Não garantimos que a informação fornecida seja
+                  completa, exata e sempre atualizada. Isto aplica-se também a todas as
+                  ligações citadas, direta ou indiretamente.
+                </p>
+                <p class="source-note">
+                  Fonte: manual PodPad, Raketfued Rockets / DLR_School_Lab
+                  Lampoldshausen/Stuttgart.
+                </p>
+              </details>
+              <p class="safety-kit">
+                Lê o <a href="./manual.pdf" download>manual completo em português</a>
+                antes de montar ou lançar.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <details class="quiz-card reveal" id="safetyQuiz">
+          <summary class="quiz-summary">
+            <span class="section-kicker">Teste rápido</span>
+            <span class="quiz-title">Sabes lançar em segurança?</span>
+            <span class="quiz-hint">5 perguntas</span>
+          </summary>
+          <div class="quiz-body">
+            <p class="quiz-intro">
+              Responde às cinco perguntas e descobre se estás pronto para a oficina.
+            </p>
+            <p class="quiz-best" id="quizBest" hidden></p>
+            <div id="quizMount"></div>
+            <noscript>
+              <p class="quiz-noscript">Ativa JavaScript para responder ao quiz de segurança.</p>
+            </noscript>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="oficina">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">08 · Oficina</span>
+          <h2>A física do voo.</h2>
+          <p>
+            Quanta água, que pressão e que altura podes esperar? Experimenta valores
+            diferentes e vê como a estimativa muda. É um modelo simplificado — a
+            realidade tem arrasto, perdas e muita física pelo meio.
+          </p>
+        </div>
+
+        <div class="calculator panel reveal" id="flightCalculator">
+          <div class="calc-grid">
+            <div class="calc-controls">
+              <h3>Define o teu lançamento</h3>
+
+              <div class="calc-field">
+                <label for="calcVolume">Volume da garrafa <output id="calcVolumeOut" for="calcVolume">1,0 L</output></label>
+                <input id="calcVolume" type="range" min="0.5" max="2" step="0.1" value="1" />
+              </div>
+
+              <div class="calc-field">
+                <label for="calcWater">Água <output id="calcWaterOut" for="calcWater">33%</output></label>
+                <input id="calcWater" type="range" min="20" max="50" step="1" value="33" />
+              </div>
+
+              <div class="calc-field">
+                <label for="calcPressure">Pressão de ensaio <output id="calcPressureOut" for="calcPressure">3,0 bar</output></label>
+                <input id="calcPressure" type="range" min="1" max="6" step="0.1" value="3" />
+              </div>
+            </div>
+
+            <div class="calc-results" aria-live="polite">
+              <h3>Estimativa teórica</h3>
+              <div class="calc-result-grid">
+                <div class="calc-result">
+                  <span>Massa de água</span>
+                  <strong id="calcWaterMass">0,33 kg</strong>
+                </div>
+                <div class="calc-result">
+                  <span>Volume de ar</span>
+                  <strong id="calcAirVolume">0,67 L</strong>
+                </div>
+                <div class="calc-result">
+                  <span>Energia disponível</span>
+                  <strong id="calcEnergy">0,4 kJ</strong>
+                </div>
+                <div class="calc-result">
+                  <span>Velocidade inicial</span>
+                  <strong id="calcSpeed">47 m/s</strong>
+                </div>
+                <div class="calc-result calc-result-wide">
+                  <span>Altura teórica</span>
+                  <strong id="calcHeight">114 m</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="calc-note">
+            <strong>Nota:</strong> este é um modelo simplificado. A altura real será
+            menor por causa do arrasto, das perdas de pressão e da água residual.
+            Usa apenas a pressão recomendada para a tua garrafa, mangueira e lançador.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="diario">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">09 · Diário</span>
+          <h2>Regista os teus voos.</h2>
+          <p>
+            Guarda a pressão, a água e a altitude de cada lançamento. Os dados ficam
+            apenas neste navegador e podes exportá-los para CSV.
+          </p>
+        </div>
+
+        <div class="flight-log-layout">
+          <form class="panel flight-form reveal" id="flightForm">
+            <h3>Novo voo</h3>
+            <div class="form-grid">
+              <label>
+                Data
+                <input id="flightDate" name="date" type="date" required />
+              </label>
+              <label>
+                Pressão (bar)
+                <input id="flightPressure" name="pressure" type="number" min="0" max="10" step="0.1" inputmode="decimal" placeholder="3,0" />
+              </label>
+              <label>
+                Água (%)
+                <input id="flightWater" name="water" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="33" />
+              </label>
+              <label>
+                Altitude (m)
+                <input id="flightAltitude" name="altitude" type="number" min="0" max="1000" step="0.1" inputmode="decimal" placeholder="20" />
+              </label>
+            </div>
+            <label class="form-full">
+              Notas
+              <textarea id="flightNotes" name="notes" rows="2" maxlength="300" placeholder="Vento, pressão, observações..."></textarea>
+            </label>
+            <div class="actions">
+              <button class="btn btn-primary" type="submit">Guardar voo</button>
+              <button class="btn btn-secondary" type="reset">Limpar</button>
+            </div>
+            <p class="form-note">Os dados ficam guardados localmente neste navegador.</p>
+            <noscript>
+              <p class="form-note">Ativa JavaScript para guardar voos neste navegador.</p>
+            </noscript>
+          </form>
+
+          <div class="panel flight-records reveal">
+            <div class="flight-summary" aria-live="polite">
+              <span id="flightCount">0 voos</span>
+              <span>Melhor altitude: <strong id="flightBest">—</strong></span>
+            </div>
+
+            <div class="table-wrap" id="flightTableWrap" hidden>
+              <p class="table-hint">Desliza a tabela para ver todas as colunas →</p>
+              <table>
+                <caption class="sr-only">Voos registados no diário de voo</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Data</th>
+                    <th scope="col">Pressão</th>
+                    <th scope="col">Água</th>
+                    <th scope="col">Altitude</th>
+                    <th scope="col">Notas</th>
+                    <th scope="col">Ações</th>
+                  </tr>
+                </thead>
+                <tbody id="flightRows"></tbody>
+              </table>
+            </div>
+
+            <p class="flight-empty" id="flightEmpty">Ainda não há voos registados.</p>
+
+            <div class="actions">
+              <button class="btn btn-small" id="exportFlights" type="button" disabled>Exportar CSV</button>
+              <button class="btn btn-small btn-danger" id="clearFlights" type="button" disabled>Apagar tudo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="manual">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="pdf-badge" aria-hidden="true">
+            <span>PDF</span>
+            <small>4 páginas</small>
+          </div>
+          <div class="download-copy">
+            <span class="section-kicker">10 · Manual</span>
+            <h2>Leva o manual contigo.</h2>
+            <p>
+              A versão em português do manual PodPad tem os materiais, a impressão 3D,
+              a montagem, o lançamento e os avisos de segurança.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="./manual.pdf" download>Descarregar manual (PDF, ~1 MB)</a>
+              <button class="btn btn-secondary" id="printPage" type="button">Imprimir esta página</button>
+              <a class="btn btn-secondary" href="https://github.com/franc-pedro/a-meter-agua" target="_blank" rel="noopener noreferrer">Ver projeto no GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section credits" id="creditos">
+      <div class="container">
+        <div class="panel reveal">
+          <h2>Créditos e licenças</h2>
+          <p>
+            O PodPad foi concebido e testado no DLR_School_Lab
+            Lampoldshausen/Stuttgart com a ajuda da
+            <a href="https://www.raketfuedrockets.com/" target="_blank" rel="noopener noreferrer">Raketfued Rockets</a>.
+            O manual, as fotografias e os modelos 3D pertencem aos respetivos autores
+            e não estão abrangidos pela licença MIT do código deste site.
+          </p>
+          <p>
+            Ficheiros CAD e STL: <a href="https://github.com/franc-pedro/a-meter-agua/tree/main/PodPad_CAD" target="_blank" rel="noopener noreferrer">PodPad_CAD</a>.
+            Software de modelação: <a href="https://www.freecad.org/" target="_blank" rel="noopener noreferrer">FreeCAD</a>.
+            Licenças de terceiros: <a href="https://github.com/franc-pedro/a-meter-agua/blob/main/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener noreferrer">THIRD_PARTY_LICENSES.md</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="workshop-toggle" id="workshopToggle" type="button" aria-pressed="false" aria-label="Modo oficina">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 15h18v3H3z" />
+      <path d="M6 15v-3a6 6 0 0 1 12 0v3" />
+      <path d="M12 6v3" />
+    </svg>
+    <span class="workshop-label">Modo oficina</span>
+  </button>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Galeria de imagens">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Fechar galeria">×</button>
+      <img id="lightboxImage" alt="" decoding="async" hidden />
+      <div class="lightbox-footer">
+        <button class="lightbox-nav" id="lightboxPrev" type="button" aria-label="Imagem anterior">←</button>
+        <p id="lightboxCaption"></p>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+        <button class="lightbox-nav" id="lightboxNext" type="button" aria-label="Imagem seguinte">→</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#topo">
+        <img src="./img/logo-96.jpg" srcset="./img/logo-96.jpg 96w, ./img/logo-192.jpg 192w" sizes="38px" width="38" height="38" alt="" />
+        <span>A Meter Água · engenharia &amp; diversão</span>
+      </a>
+      <div class="footer-links">
+        <a href="./manual.pdf" download>Manual PDF</a>
+        <a href="https://github.com/franc-pedro/a-meter-agua" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#seguranca">Segurança</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
