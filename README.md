@@ -1,3 +1,6 @@
+![rocket](img/rocket_crop.png)
+
+---
 # 🚀 A Meter Água
 
 Um projeto educativo e experimental que combina **ciência e engenharia** com **eletrónica e programação**.
