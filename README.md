@@ -1,6 +1,7 @@
-![rocket](img/rocket_crop.png)
+<img src="img/rocket_crop.png" alt="Rocket" height="400" />
 
 ---
+
 # 🚀 A Meter Água
 
 Um projeto educativo e experimental que combina **ciência e engenharia** com **eletrónica e programação**.
@@ -32,3 +33,8 @@ Consulta os documentos complementares do projeto nos links abaixo:
 Este projeto utiliza bibliotecas, exemplos de código e recursos externos devidamente licenciados pelos respetivos autores. Consulta os detalhes em:
 
 * [Third-Party Licenses](./THIRD_PARTY_LICENSES.md)
+
+--- 
+<img src="img/VPHorizontalCMYK.png" alt="GRA" height="80" />
+
+> <sub> Projeto financiado pela Vice-Presidência do Governo dos Açores, através da Direção Regional da Ciência, Inovação e Desenvolvimento </sub>
