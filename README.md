@@ -1,4 +1,6 @@
+<p align="center">
 <img src="img/rocket_crop.png" alt="Rocket" height="400" />
+</p>
 
 ---
 
